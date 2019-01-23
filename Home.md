@@ -1,3 +1,3 @@
 Welcome to the introducingphp wiki!
 
-[[Intriductory overview]]
+[[Intriductory overyview]]
